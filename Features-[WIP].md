@@ -2,7 +2,7 @@
 This section describes the main features of the two parts of the SC: (1) the lottery and (2) the VRFv2.
 
 ### Lottery features
-A lottery comes indexed by `_lotteryId`, which represents the id of the edition. Due to type of the variable (`uint256`), the SC is capable of managing until $2^{256} - 2$ lottery editions [^1], sequentially. Once the current loto had ended the SC keep within the blockchain storage the respective data, keeping accessible using the reading functionalities.
+A lottery comes indexed by `_lotteryId`, which represents the id of the edition. Due to type of the variable (`uint256`), the SC is capable of managing until $2^{256} - 2$ lottery editions[^1], sequentially. Once the current loto had ended the SC keep within the blockchain storage the respective data, keeping accessible using the reading functionalities.
 
 #### Reading
 
