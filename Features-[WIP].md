@@ -58,6 +58,5 @@ Other functionalities can be found inherited from the following [Chainlink contr
 - [VRFCoordinatorV2Interface.sol](https://github.com/smartcontractkit/chainlink/blob/develop/contracts/src/v0.8/interfaces/VRFCoordinatorV2Interface.sol)
 - [LinkTokenInterface.sol](https://github.com/smartcontractkit/chainlink/blob/develop/contracts/src/v0.8/interfaces/LinkTokenInterface.sol)
 
----
 
 [^1]: The reason of $2^{256} - 2$ is that the first lottery index is not 0, but it is 1.
